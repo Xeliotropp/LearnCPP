@@ -1,4 +1,5 @@
 # C++ Lessons
 
-- ### [Lesson 1 - Hello World](./Lesson01/main.cpp)
-- ### [Lesson 2 - Variables](./Lesson02/main.cpp)
+- **[Lesson 1 - Hello World](./Lesson01/main.cpp)**
+- **[Lesson 2 - Variables](./Lesson02/main.cpp)**
+- **[Lesson 3 - Constants](./Lesson03/main.cpp)**
