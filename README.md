@@ -1,5 +1,4 @@
 # C++ Lessons
-
 ---
 
 - ### [Lesson 1 - Hello World](./Lesson01/main.cpp)
